@@ -16,10 +16,10 @@
             "language": "Go",
             "license": "Apache-2.0",
             "last_commit": "2026-11-27T10:32:29Z",
-            "open_issues": 344,
+            "open_issues": 345,
             "owner": "aquasecurity",
             "repo": "trivy",
-            "stars": 39833,
+            "stars": 39863,
             "topics": [
               "containers",
               "devsecops",
@@ -52,11 +52,11 @@
             "id": 395283401,
             "language": "Go",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T15:00:05Z",
-            "open_issues": 120,
+            "last_commit": "2026-11-28T14:05:04Z",
+            "open_issues": 127,
             "owner": "kubescape",
             "repo": "kubescape",
-            "stars": 12000,
+            "stars": 12003,
             "topics": [
               "best-practice",
               "devops",
@@ -85,7 +85,7 @@
             "open_issues": 59,
             "owner": "falcosecurity",
             "repo": "falco",
-            "stars": 9621,
+            "stars": 9626,
             "topics": [
               "cloud-native",
               "cncf",
@@ -143,7 +143,7 @@
             "id": 330405184,
             "language": "Go",
             "license": "AGPL-3.0",
-            "last_commit": "2026-11-27T13:21:07Z",
+            "last_commit": "2026-11-28T11:49:45Z",
             "open_issues": 4,
             "owner": "turbot",
             "repo": "steampipe",
@@ -369,7 +369,7 @@
             "open_issues": 14,
             "owner": "jtblin",
             "repo": "kube2iam",
-            "stars": 2041,
+            "stars": 2040,
             "topics": [
               "aws",
               "kubernetes"
@@ -1125,7 +1125,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T03:53:14.483Z",
+    "last_updated": "2026-11-29T03:01:13.236Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome Kubernetes security resources",
