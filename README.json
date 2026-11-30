@@ -16,10 +16,10 @@
             "language": "Go",
             "license": "Apache-2.0",
             "last_commit": "2026-11-27T10:32:29Z",
-            "open_issues": 345,
+            "open_issues": 346,
             "owner": "aquasecurity",
             "repo": "trivy",
-            "stars": 39863,
+            "stars": 39895,
             "topics": [
               "containers",
               "devsecops",
@@ -52,11 +52,11 @@
             "id": 395283401,
             "language": "Go",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-28T14:05:04Z",
-            "open_issues": 127,
+            "last_commit": "2026-11-29T16:46:34Z",
+            "open_issues": 126,
             "owner": "kubescape",
             "repo": "kubescape",
-            "stars": 12003,
+            "stars": 12008,
             "topics": [
               "best-practice",
               "devops",
@@ -85,7 +85,7 @@
             "open_issues": 59,
             "owner": "falcosecurity",
             "repo": "falco",
-            "stars": 9626,
+            "stars": 9628,
             "topics": [
               "cloud-native",
               "cncf",
@@ -147,7 +147,7 @@
             "open_issues": 4,
             "owner": "turbot",
             "repo": "steampipe",
-            "stars": 8024,
+            "stars": 8023,
             "topics": [
               "aws",
               "azure",
@@ -272,7 +272,7 @@
             "open_issues": 84,
             "owner": "aquasecurity",
             "repo": "kube-hunter",
-            "stars": 5093,
+            "stars": 5094,
             "topics": [
               "hacktoberfest",
               "kubernetes-clusters",
@@ -393,7 +393,7 @@
             "open_issues": 263,
             "owner": "aquasecurity",
             "repo": "trivy-operator",
-            "stars": 2025,
+            "stars": 2026,
             "topics": [
               "cloud-native",
               "golang",
@@ -642,8 +642,8 @@
             "id": 204312226,
             "language": "Go",
             "license": "MIT",
-            "last_commit": "2026-11-14T03:47:37Z",
-            "open_issues": 19,
+            "last_commit": "2026-11-29T08:16:46Z",
+            "open_issues": 15,
             "owner": "ricoberger",
             "repo": "vault-secrets-operator",
             "stars": 689,
@@ -1125,7 +1125,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T03:01:13.236Z",
+    "last_updated": "2026-11-30T03:24:07.286Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome Kubernetes security resources",
